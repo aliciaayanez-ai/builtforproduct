@@ -3,69 +3,127 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Built For Product | Helping Founders Build Products That Scale</title>
-  <meta name="description" content="Embedded product leadership for startups. I help founders find and fix the product problems that actually matter.">
+  <link rel="canonical" href="https://www.builtforproduct.com/">
+  <link rel="icon" href="assets/logo-icon.svg" type="image/svg+xml">
+  <title>Built For Product | Embedded Product Leadership for Startups</title>
+  <meta name="description" content="Embedded product leadership for startups. Project support at $175/hour, four-week diagnostics from $12,000, and ongoing fractional leadership.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
   <!-- NAV -->
   <nav class="nav">
     <div class="container nav-inner">
-      <a href="#" class="logo">Built<span>For</span>Product</a>
-      <div class="nav-links">
-        <a href="#problem">Why</a>
-        <a href="#how">How</a>
+      <a href="#" class="logo" aria-label="Built For Product home"><img class="logo-mark" src="assets/logo-icon.svg" alt="" width="36" height="36"><span class="logo-name">Built<span>For</span>Product</span></a>
+      <div class="nav-links" id="navigation">
+        <a href="#about">About</a>
+        <a href="#problem">How I can help</a>
         <a href="#work">Work</a>
         <a href="#pricing">Pricing</a>
-        <a href="#about">About</a>
-        <a href="#start">Contact</a>
+        <a href="schedule/index.html">Book a call</a>
       </div>
-      <button class="mobile-toggle" aria-label="Menu">
+      <button class="mobile-toggle" aria-label="Open menu" aria-controls="navigation" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
     </div>
   </nav>
 
+  <main id="main">
   <!-- HERO -->
-  <section class="hero">
+  <section class="hero hero-simple">
     <div class="container">
-      <h1>Your team is shipping.<br><span class="highlight">But the needle isn't moving.</span></h1>
-      <p class="hero-sub">I help founders find and fix the product problems that actually matter — so you stop chasing symptoms and start driving outcomes.</p>
-      <p class="hero-proof">I'm Alicia — 13 years and $280M+ in impact across marketplaces, e-commerce, and logistics at Uber, Walmart, and Etsy.</p>
-      <a href="#start" class="btn btn-lg">Book a Free 30-Min Call</a>
+      <div class="hero-content">
+        <p class="eyebrow">Product building &middot; Leadership &middot; Advisory</p>
+        <h1>Know what to build.<br><span class="highlight">Get the right work shipped.</span></h1>
+        <p class="hero-sub">I help founders turn customer problems into clear product priorities, then work alongside their teams to ship and improve the solution.</p>
+        <div class="hero-actions">
+          <a href="schedule/index.html" class="btn btn-lg">Discuss your product</a>
+          <a href="#work" class="hero-work-link">See my work</a>
+        </div>
+        <p class="hero-note">Project support at $175/hour. Fractional Head of Product engagements available.</p>
+      </div>
     </div>
   </section>
 
-  <!-- PROBLEM -->
-  <section id="problem" class="section">
+  <section class="experience-band" aria-labelledby="experience-heading">
     <div class="container">
-      <p class="section-intro">You're shipping. Metrics aren't moving. Users churn and you're not sure why — or worse, you think you know but the fixes aren't working. It's almost always the same thing: your product has a trust problem.</p>
-      <div class="card-grid">
-        <div class="card">
-          <div class="card-icon">
-            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
-          </div>
-          <h3>"We're shipping, but outcomes aren't improving"</h3>
-          <p>Features go out the door, but conversion, retention, or NPS doesn't move. The problem isn't velocity — it's that you're solving the wrong problems.</p>
+      <h2 id="experience-heading">Product leadership at</h2>
+      <p>Full-time and fractional roles</p>
+      <ul class="experience-logos">
+        <li><a href="#synthefy" class="company-lockup" aria-label="Synthefy — view my work"><img src="assets/companies/synthefy.svg" alt="" width="28" height="32"><span>Synthefy</span></a></li>
+        <li><a href="#arcade" class="company-lockup" aria-label="Arcade AI — view my work"><img src="assets/companies/arcade.png" alt="" width="30" height="30"><span>Arcade AI</span></a></li>
+        <li><a href="#ellmo" class="company-lockup" aria-label="eLLMo AI — view my work"><img src="assets/companies/ellmo.svg" alt="" width="30" height="30"><span>eLLMo AI</span></a></li>
+        <li><a href="#etsy" aria-label="Etsy — view my work"><img class="company-etsy" src="assets/companies/etsy.svg" alt="Etsy" width="82" height="49"></a></li>
+        <li><a href="#walmart" class="company-lockup company-walmart" aria-label="Walmart — view my work"><img class="walmart-wordmark" src="assets/companies/walmart-wordmark.svg" alt="Walmart" width="96" height="18"><img src="assets/companies/walmart-spark.svg" alt="" width="22" height="25"></a></li>
+        <li><a href="#uber" aria-label="Uber — view my work"><img class="company-uber" src="assets/companies/uber.svg" alt="Uber" width="88" height="31"></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section section-about">
+    <div class="container about-layout">
+      <div class="about-photo">
+        <img src="assets/headshot.jpg" alt="Alicia Yanez">
+      </div>
+      <div class="about-content">
+        <h2>Hi, I'm Alicia.</h2>
+        <div class="about-text">
+          <p>I'm the founder of Built For Product. I build 0-to-1 products and help teams grow them, from customer discovery and strategy through launch and commercialization.</p>
+          <p>I've led product teams and worked hands-on with founders. As your fractional Head of Product, I figure out what's actually blocking your product — then I fix it with you.</p>
         </div>
-        <div class="card">
-          <div class="card-icon">
-            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
-          </div>
-          <h3>"Customer insights aren't reaching the roadmap"</h3>
-          <p>Your team is building what's loudest, not what's most important. There's no system connecting what users actually need to what gets prioritized.</p>
-        </div>
-        <div class="card">
-          <div class="card-icon">
-            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M16 16s-1.5-2-4-2-4 2-4 2"></path><line x1="9" y1="9" x2="9.01" y2="9"></line><line x1="15" y1="9" x2="15.01" y2="9"></line></svg>
-          </div>
-          <h3>"Quick wins keep creating new fires"</h3>
-          <p>Every fix creates a new problem downstream. You need someone who sees the system — not just the symptom.</p>
-        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW I CAN HELP -->
+  <section id="problem" class="section help-section">
+    <div class="container">
+      <h2>How I can help</h2>
+      <p class="section-intro">A first product, a problem to fix, or a product function to lead.</p>
+      <div class="help-grid">
+        <article class="help-option">
+          <p class="eyebrow">Launch a product</p>
+          <h3>Get the first version into customers' hands.</h3>
+          <p>I lead discovery, MVP scoping, and testing, then work with your team through launch.</p>
+          <ul class="help-logos" aria-label="Relevant experience: launch a product">
+            <li><a href="#ellmo" class="company-lockup" aria-label="eLLMo AI — view my work"><img src="assets/companies/ellmo.svg" alt="" width="30" height="30"><span>eLLMo AI</span></a></li>
+            <li><a href="#arcade" class="company-lockup" aria-label="Arcade AI — view my work"><img src="assets/companies/arcade.png" alt="" width="30" height="30"><span>Arcade AI</span></a></li>
+            <li><a href="#walmart" class="company-lockup company-walmart" aria-label="Walmart — view my work"><img class="walmart-wordmark" src="assets/companies/walmart-wordmark.svg" alt="Walmart" width="96" height="18"><img src="assets/companies/walmart-spark.svg" alt="" width="22" height="25"></a></li>
+            <li><a href="#uber" aria-label="Uber — view my work"><img class="company-uber" src="assets/companies/uber.svg" alt="Uber" width="88" height="31"></a></li>
+          </ul>
+          <a href="#ellmo">eLLMo AI: investor demo and product beta</a>
+        </article>
+        <article class="help-option">
+          <p class="eyebrow">Improve a product</p>
+          <h3>Find what's blocking conversion or retention.</h3>
+          <p>I connect customer research and product data to a focused change we can ship and measure.</p>
+          <ul class="help-logos" aria-label="Relevant experience: improve a product">
+            <li><a href="#arcade" class="company-lockup" aria-label="Arcade AI — view my work"><img src="assets/companies/arcade.png" alt="" width="30" height="30"><span>Arcade AI</span></a></li>
+            <li><a href="#etsy" aria-label="Etsy — view my work"><img class="company-etsy" src="assets/companies/etsy.svg" alt="Etsy" width="82" height="49"></a></li>
+            <li><a href="#walmart" class="company-lockup company-walmart" aria-label="Walmart — view my work"><img class="walmart-wordmark" src="assets/companies/walmart-wordmark.svg" alt="Walmart" width="96" height="18"><img src="assets/companies/walmart-spark.svg" alt="" width="22" height="25"></a></li>
+            <li><a href="#uber" aria-label="Uber — view my work"><img class="company-uber" src="assets/companies/uber.svg" alt="Uber" width="88" height="31"></a></li>
+          </ul>
+          <a href="#arcade">Arcade AI: checkout drop-off from 30% to 10%</a>
+        </article>
+        <article class="help-option">
+          <p class="eyebrow">Lead product</p>
+          <h3>Have someone own the decisions and follow-through.</h3>
+          <p>I embed as your product leader, owning priorities and execution alongside your design and engineering team.</p>
+          <ul class="help-logos" aria-label="Relevant experience: lead product">
+            <li><a href="#synthefy" class="company-lockup" aria-label="Synthefy — view my work"><img src="assets/companies/synthefy.svg" alt="" width="28" height="32"><span>Synthefy</span></a></li>
+            <li><a href="#arcade" class="company-lockup" aria-label="Arcade AI — view my work"><img src="assets/companies/arcade.png" alt="" width="30" height="30"><span>Arcade AI</span></a></li>
+            <li><a href="#ellmo" class="company-lockup" aria-label="eLLMo AI — view my work"><img src="assets/companies/ellmo.svg" alt="" width="30" height="30"><span>eLLMo AI</span></a></li>
+            <li><a href="#etsy" aria-label="Etsy — view my work"><img class="company-etsy" src="assets/companies/etsy.svg" alt="Etsy" width="82" height="49"></a></li>
+            <li><a href="#walmart" class="company-lockup company-walmart" aria-label="Walmart — view my work"><img class="walmart-wordmark" src="assets/companies/walmart-wordmark.svg" alt="Walmart" width="96" height="18"><img src="assets/companies/walmart-spark.svg" alt="" width="22" height="25"></a></li>
+            <li><a href="#uber" aria-label="Uber — view my work"><img class="company-uber" src="assets/companies/uber.svg" alt="Uber" width="88" height="31"></a></li>
+          </ul>
+          <a href="#synthefy">Synthefy: product direction and commercial strategy</a>
+        </article>
       </div>
     </div>
   </section>
@@ -74,23 +132,33 @@
   <section id="how" class="section section-alt">
     <div class="container">
       <h2>I don't just advise. <span class="highlight">I embed.</span></h2>
-      <p class="section-intro">I work inside your team as a product partner — with a repeatable system for turning chaos into outcomes. Think of it as hiring a Head of Product for a focused sprint.</p>
-      <div class="steps">
-        <div class="step">
-          <div class="step-num">1</div>
+      <p class="section-intro">A continuous loop, with a clear decision at each step.</p>
+      <ol class="steps">
+        <li class="step">
+          <div class="step-num" aria-hidden="true">1</div>
           <h3>Discover</h3>
-          <p>Interview users across segments — not just happy customers. Run pre-mortems before kickoff. Prototype the riskiest assumption first, not the easiest feature. Find where the real breakdowns are.</p>
-        </div>
-        <div class="step">
-          <div class="step-num">2</div>
+          <p class="step-question">What problem is worth solving?</p>
+          <p>Talk to customers, examine their workflow, and use product data to find the real breakdown.</p>
+          <p class="step-output"><strong>What we leave with:</strong> A clear customer problem and the riskiest assumption to test.</p>
+        </li>
+        <li class="step">
+          <div class="step-num" aria-hidden="true">2</div>
           <h3>Build & Calibrate</h3>
-          <p>Ship the simplest thing that works. Define success metrics upfront, then calibrate against reality — not just verify against a spec. Build with your team, not in a silo.</p>
-        </div>
-        <div class="step">
-          <div class="step-num">3</div>
+          <p class="step-question">What's the smallest useful thing to test?</p>
+          <p>Test the riskiest assumption, agree on success measures, and build a focused solution with your team.</p>
+          <p class="step-output"><strong>What we leave with:</strong> A focused prototype or release, with clear measures of success.</p>
+        </li>
+        <li class="step">
+          <div class="step-num" aria-hidden="true">3</div>
           <h3>Measure & Iterate</h3>
-          <p>Observe what's actually happening in production. Turn failure patterns into new tests. Every cycle tightens the loop — and I leave your team with the systems to keep going without me.</p>
-        </div>
+          <p class="step-question">What changed, and what do we do next?</p>
+          <p>Observe what customers actually do. Use the evidence to decide what to keep, change, or stop.</p>
+          <p class="step-output"><strong>What we leave with:</strong> A decision to keep, change, or stop, with the evidence behind it.</p>
+        </li>
+      </ol>
+      <div class="process-loop">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m17 2 4 4-4 4M3 11V9a3 3 0 0 1 3-3h15m-14 16-4-4 4-4M21 13v2a3 3 0 0 1-3 3H3"/></svg>
+        <p>What we learn shapes the next cycle.</p>
       </div>
     </div>
   </section>
@@ -98,39 +166,91 @@
   <!-- CASE STUDIES -->
   <section id="work" class="section">
     <div class="container">
-      <h2>Real founder problems. <span class="highlight">Real results.</span></h2>
+      <h2>Small teams. <span class="highlight">Real product work.</span></h2>
       <div class="cases">
 
-        <div class="case">
+        <article id="synthefy" class="case case-latest">
+          <div class="case-header">
+            <span class="case-company">Synthefy</span>
+            <span class="case-label">Latest role &middot; Foundation models</span>
+          </div>
+          <span class="case-method">VP of Product &middot; Full-time</span>
+          <h3>Finding the customer problems a prediction model can solve</h3>
+          <details class="case-detail"><summary>Read the project details</summary>
+          <p class="case-problem">A foundation model opens up many possible use cases. The product question is where its capabilities solve a customer problem worth paying for.</p>
+          <p class="case-action"><strong>What I led:</strong> Product discovery, direction, and commercial strategy alongside the founders, Research, and Engineering. Translated customer workflows and model capabilities into product requirements, prototypes, and evaluation criteria. Shaped target customer profiles, positioning, pilot offers, and a vendor-embedding approach — advising where to invest, test further, or pause.</p>
+          </details>
+          <div class="case-results">
+            <div class="metric">
+              <span class="metric-value">2</span>
+              <span class="metric-label">Customer forecasting pilots with Research and Engineering</span>
+            </div>
+          </div>
+        </article>
+
+        <div id="arcade" class="case">
           <div class="case-header">
             <span class="case-company">Arcade AI</span>
             <span class="case-label">Series A &middot; E-commerce</span>
           </div>
+          <p class="case-role">Fractional Head of Product</p>
           <span class="case-method">Prioritization &middot; Minimum Viable Scope</span>
-          <h3>"Buyers were abandoning checkout on $500+ items"</h3>
-          <p class="case-problem">Luxury buyers hit surprise customs duties at delivery. 100% of international revenue at risk after de minimis ended overnight. 8 weeks, 2 engineers, infinite backlog.</p>
-          <p class="case-action"><strong>What I did:</strong> Prioritized the one thing that would kill international revenue over everything else. Scoped to the minimum viable solution — duties shown upfront at checkout. Built a self-service portal for makers. No over-engineering.</p>
+          <h3>Clear duties at checkout. A reliable path to fulfillment.</h3>
+          <details class="case-detail"><summary>Read the project details</summary>
+          <p class="case-problem">International buyers needed to see customs duties upfront, and makers needed a reliable process to fulfill those orders.</p>
+          <p class="case-action"><strong>What I did:</strong> Defined requirements and led delivery of the FlavorCloud integration across checkout and maker fulfillment. In a separate checkout improvement, partnered with the CEO and design lead to reduce guest drop-off from 30% to 10%.</p>
+          </details>
           <div class="case-results">
             <div class="metric">
               <span class="metric-value">0</span>
               <span class="metric-label">Blocked checkouts from Day 1</span>
             </div>
             <div class="metric">
-              <span class="metric-value">99%</span>
-              <span class="metric-label">Duties accuracy (from 95%)</span>
+              <span class="metric-value">30% to 10%</span>
+              <span class="metric-label">Guest checkout drop-off after redesign</span>
             </div>
           </div>
         </div>
 
-        <div class="case">
+        <article id="ellmo" class="case">
+          <div class="case-header">
+            <span class="case-company">eLLMo AI</span>
+            <span class="case-label">Startup &middot; AI</span>
+          </div>
+          <span class="case-method">MVP definition &middot; Prototyping &amp; Evaluation</span>
+          <h3>From concept to an investor demo and product beta</h3>
+          <details class="case-detail"><summary>Read the project details</summary>
+          <p class="case-problem">An early-stage AI commerce platform for buyer simulation, conversion testing, and AI search visibility needed working product experiences to demonstrate and evaluate.</p>
+          <p class="case-action"><strong>What I did:</strong> Built a working demo for investor calls and advanced a content management studio from concept to beta. Integrated PostHog analytics and defined evaluation frameworks for accuracy, latency, and cost.</p>
+          </details>
+          <div class="case-results">
+            <div class="metric">
+              <span class="metric-value">Demo</span>
+              <span class="metric-label">Built for investor calls</span>
+            </div>
+            <div class="metric">
+              <span class="metric-value">Beta</span>
+              <span class="metric-label">Content management studio</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <details class="work-archive">
+        <summary>Earlier work at Etsy, Walmart, and Uber<span>$280M incremental GMS · 115K weekly trips · 1M+ weekly trips</span></summary>
+      <div class="cases">
+
+        <div id="etsy" class="case">
           <div class="case-header">
             <span class="case-company">Etsy</span>
             <span class="case-label">Public &middot; Marketplace</span>
           </div>
           <span class="case-method">Experimentation &middot; Incremental Rollout</span>
           <h3>"40% of listings showed no delivery date"</h3>
+          <details class="case-detail"><summary>Read the project details</summary>
           <p class="case-problem">Buyers couldn't trust when items would arrive. Delivery estimates were 5 days slower than reality. The problem wasn't the model — it was trust.</p>
-          <p class="case-action"><strong>What I did:</strong> Led 50-person org to build ML-powered delivery estimation across 70M listings. Ran 4 concurrent experiments with repeat purchase rate as the guardrail — not just delivery accuracy. Rolled out incrementally: high-confidence predictions first, then expanded coverage. Challenged the CEO's 95% accuracy threshold with data showing we were leaving $250M on the table.</p>
+          <p class="case-action"><strong>What I did:</strong> Led a 50-person cross-functional organization across three squads. Partnered with Engineering and Data Science to improve delivery-date accuracy from 60% to 98%, lift conversion by 1.2 percentage points, and generate $280M+ in incremental GMS, validated through holdout experiments. Used delivery-date experiments and causal impact analysis to shape the multi-year strategy.</p>
+          </details>
           <div class="case-results">
             <div class="metric">
               <span class="metric-value">$280M</span>
@@ -147,15 +267,17 @@
           </div>
         </div>
 
-        <div class="case">
+        <div id="walmart" class="case">
           <div class="case-header">
             <span class="case-company">Walmart Spark</span>
             <span class="case-label">Enterprise &middot; Logistics</span>
           </div>
-          <span class="case-method">ML Systems &middot; Production Feedback Loop</span>
+          <span class="case-method">Product Strategy &middot; ML-powered Dispatch</span>
           <h3>"The driver app was unreliable and capping growth"</h3>
+          <details class="case-detail"><summary>Read the project details</summary>
           <p class="case-problem">Constant crashes, poor driver-order matching, confusing UX. Drivers were churning and weekly deliveries plateaued at 15K.</p>
-          <p class="case-action"><strong>What I did:</strong> Directed 70-person org. Launched ML matching system making 115K pricing and dispatch decisions per week. Production anomalies fed back into model improvements — every pricing outlier became a test case. Measured against margin AND conversion, not just model accuracy.</p>
+          <p class="case-action"><strong>What I did:</strong> Set product strategy across four squads in a 70-person organization. Led ML-powered dispatch improvements that doubled acceptance rates and reduced assignment time from three hours to 15 minutes, supporting growth from 15K to 115K weekly trips.</p>
+          </details>
           <div class="case-results">
             <div class="metric">
               <span class="metric-value">115K</span>
@@ -168,82 +290,46 @@
           </div>
         </div>
 
-        <div class="case">
+        <div id="uber" class="case">
           <div class="case-header">
             <span class="case-company">Uber Peru</span>
             <span class="case-label">Growth Market &middot; Marketplace</span>
           </div>
           <span class="case-method">Discovery &middot; 0-to-1</span>
           <h3>"1,000 weekly trips in a city of 10 million"</h3>
+          <details class="case-detail"><summary>Read the project details</summary>
           <p class="case-problem">No supply infrastructure, no trust, no playbook. The discovery wasn't "how do we grow rides" — it was "what's actually preventing supply from showing up?"</p>
-          <p class="case-action"><strong>What I did:</strong> Built the team (70 people), onboarding system, and safety features from scratch. Measured neighborhood-by-neighborhood — each metric had a clear go/no-go threshold. Localized the product for Lima's market.</p>
+          <p class="case-action"><strong>What I did:</strong> Built a team of eight operations and marketing managers and 70 customer service representatives. Led acquisition and engagement, championed onboarding integrations, and helped scale Peru from 1K to 1M+ weekly trips in 18 months. Built operational playbooks adopted across LATAM.</p>
+          </details>
           <div class="case-results">
             <div class="metric">
               <span class="metric-value">1M+</span>
               <span class="metric-label">Weekly trips (from 1K)</span>
             </div>
             <div class="metric">
-              <span class="metric-value">8</span>
-              <span class="metric-label">Countries adopted the model</span>
+              <span class="metric-value">LATAM</span>
+              <span class="metric-label">Operational playbooks adopted across the region</span>
             </div>
           </div>
         </div>
 
       </div>
-    </div>
-  </section>
-
-  <!-- ABOUT -->
-  <section id="about" class="section section-alt">
-    <div class="container about-layout">
-      <div class="about-photo">
-        <img src="assets/headshot.jpg" alt="Alicia Yanez">
-      </div>
-      <div class="about-content">
-        <h2>Who I am</h2>
-        <div class="about-text">
-          <p>13 years of product leadership — Uber Peru from 1K to 1M weekly trips, Walmart's driver app from 15K to 115K deliveries, Etsy's delivery estimates from 60% to 98% accuracy and $280M in incremental revenue.</p>
-          <p>Now I embed with founders as a fractional Head of Product. Same work, smaller teams, faster loops. I figure out what's actually blocking your product — then I fix it with you.</p>
-        </div>
-        <div class="credibility">
-          <span>Etsy</span>
-          <span>Walmart</span>
-          <span>Uber</span>
-          <span>Arcade AI</span>
-          <span>eLLmo AI</span>
-        </div>
-      </div>
+      </details>
     </div>
   </section>
 
   <!-- TESTIMONIALS -->
   <section class="section">
     <div class="container">
-      <h2>What leaders say</h2>
+      <h2>What founders and teams say</h2>
       <div class="testimonials">
         <blockquote class="testimonial">
-          <p>"She doesn't just lead projects; she sparks movements. Teams rally around her because her passion is magnetic, her clarity is unmatched, and her ability to turn chaos into momentum is a superpower."</p>
-          <cite>Mike Ebener, Founder, Ask Safely</cite>
-        </blockquote>
-        <blockquote class="testimonial">
           <p>"I was impressed with how much background Alicia did on a topic in which she had to get up to speed really quickly. She was great at coordinating across different functional areas, she listened to different perspectives, and she was persistent in driving toward the end goal. I highly recommend the services she provides to early stage startups."</p>
-          <cite>Marcus Cheng, VP Supply Chain, Arcade AI</cite>
+          <cite>Marcus Chung, VP Supply Chain, Arcade AI</cite>
         </blockquote>
         <blockquote class="testimonial">
-          <p>"Alicia has a rare gift for connecting with users and translating insights into real product wins. Her strategic thinking and collaborative energy push teams to build better, faster, and with more heart."</p>
-          <cite>Denys Vorobyov, Founder, EltexSoft</cite>
-        </blockquote>
-        <blockquote class="testimonial">
-          <p>"Alicia gets things done. She has relentless drive, stays incredibly organized, and sets crystal-clear expectations with her team. She's the PM lead you want when execution matters."</p>
-          <cite>Ray Flournoy, VP Product, Etsy</cite>
-        </blockquote>
-        <blockquote class="testimonial">
-          <p>"Her ability to seamlessly align the goals of the product team with our data science insights demonstrated a strategic mindset that greatly contributed to our achievements. I highly recommend Ali for her leadership, collaborative spirit, and strategic prowess in product management."</p>
-          <cite>Kartik Garimella, Analytics Management, Etsy</cite>
-        </blockquote>
-        <blockquote class="testimonial">
-          <p>"We brought Alicia in to help us figure out what to build next — and she reframed the whole problem. Within two weeks she'd talked to our users, found the gaps we'd been ignoring, and gave us a roadmap we actually believed in. She works like a cofounder, not a consultant."</p>
-          <cite>Adrienne Murga, Founder, eLLmo AI</cite>
+          <p>"We brought Alicia in to help us figure out what to build next — and she reframed the whole problem. Within two weeks she'd talked to our users, found the gaps we'd been ignoring, and gave us a roadmap we actually believed in."</p>
+          <cite>Adrienne Murga, Founder, eLLMo AI</cite>
         </blockquote>
       </div>
     </div>
@@ -252,27 +338,29 @@
   <!-- PRICING -->
   <section id="pricing" class="section section-alt">
     <div class="container">
-      <h2>How we can work together</h2>
-      <p class="section-intro">Every engagement starts with a diagnostic. I figure out what's actually broken before I touch anything.</p>
-      <div class="card-grid">
-        <div class="card">
+      <h2>Ways to work together</h2>
+      <p class="section-intro">Start with a defined project, a diagnostic, or ongoing ownership.</p>
+      <div class="engagement-list">
+        <article class="engagement-option">
+          <h3>Embedded Project Support</h3>
+          <p>A specific project, from scoping through delivery. Scope, estimated hours, and budget agreed upfront.</p>
+          <p class="engagement-price">$175/hour</p>
+        </article>
+        <article class="engagement-option">
           <h3>Diagnostic Sprint</h3>
-          <p style="font-size:1.4rem; font-weight:800; color:var(--primary); margin:12px 0;">Fixed scope</p>
-          <p>Full sweep — product, positioning, sales process, competitive landscape. You get a written diagnosis, prioritized roadmap, and a 30-day plan.</p>
-          <p style="font-size:0.85rem; color:var(--text-light); margin-top:12px;">Best for: founders who know something's off but aren't sure what.</p>
-        </div>
-        <div class="card" style="border-color:var(--accent);">
-          <h3>Part-Time Embedded</h3>
-          <p style="font-size:1.4rem; font-weight:800; color:var(--primary); margin:12px 0;">Monthly retainer</p>
-          <p>I pick up one workstream or problem area and run with it — advise and execute, not just consult.</p>
-          <p style="font-size:0.85rem; color:var(--text-light); margin-top:12px;">Best for: teams that need a product leader but aren't ready for a full-time hire.</p>
-        </div>
-        <div class="card">
-          <h3>Full-Time Embedded</h3>
-          <p style="font-size:1.4rem; font-weight:800; color:var(--primary); margin:12px 0;">Monthly retainer</p>
-          <p>I own the product function. Strategy, roadmap, team, execution. Like hiring a Head of Product — without the 6-month search.</p>
-          <p style="font-size:0.85rem; color:var(--text-light); margin-top:12px;">Best for: post-raise teams that need to move now.</p>
-        </div>
+          <p>Four weeks to a written diagnosis, prioritized roadmap, and 30-day action plan.</p>
+          <p class="engagement-price">From $12,000</p>
+        </article>
+        <article class="engagement-option">
+          <h3>Fractional Head of Product</h3>
+          <p>I own a focused workstream and lead product decisions and execution with your team.</p>
+          <p class="engagement-price">From $15,000<span>per month</span></p>
+        </article>
+        <article class="engagement-option">
+          <h3>Full-Time Roles</h3>
+          <p>Available for full-time product leadership roles, owning strategy, roadmap, team, and execution.</p>
+          <p class="engagement-price"><a href="schedule/index.html" class="engagement-link">Discuss a role</a></p>
+        </article>
       </div>
     </div>
   </section>
@@ -280,17 +368,18 @@
   <!-- CTA -->
   <section id="start" class="section section-cta">
     <div class="container">
-      <h2>Not sure what's broken?</h2>
-      <p>30 minutes. I'll tell you what's actually blocking your product — and what to fix first. No pitch, no deck.</p>
-      <a href="https://calendar.app.google/iBGwLPBiHCUy7S1s6" class="btn btn-lg btn-white">Book a Free 30-Min Call</a>
-      <p class="cta-note">Just curious? <a href="https://www.builtforproduct.com/test/" class="cta-link">Run the instant 8-second test on your site</a></p>
+      <h2>What needs to move forward?</h2>
+      <p>Let's talk about your product, the work you need done, and whether there's a fit.</p>
+      <a href="schedule/index.html" class="btn btn-white">Discuss your product</a>
+      <p class="cta-note">Prefer email? <a href="mailto:alicia@builtforproduct.com" class="cta-link">alicia@builtforproduct.com</a></p>
     </div>
   </section>
+  </main>
 
   <!-- FOOTER -->
   <footer class="footer">
     <div class="container footer-inner">
-      <a href="#" class="logo logo-footer">Built<span>For</span>Product</a>
+      <a href="#" class="logo logo-footer logo-lockup" aria-label="Built For Product home"><img src="assets/logo-github.png" alt="Built For Product" width="200" height="104"></a>
       <div class="footer-links">
         <a href="mailto:alicia@builtforproduct.com">alicia@builtforproduct.com</a>
         <a href="https://linkedin.com/in/alicia-a-yanez" target="_blank" rel="noopener">LinkedIn</a>
@@ -299,26 +388,7 @@
     </div>
   </footer>
 
-  <script>
-    // Mobile nav toggle
-    const toggle = document.querySelector('.mobile-toggle');
-    const navLinks = document.querySelector('.nav-links');
-    toggle.addEventListener('click', () => {
-      navLinks.classList.toggle('open');
-      toggle.classList.toggle('open');
-    });
-    // Close nav on link click
-    navLinks.querySelectorAll('a').forEach(link => {
-      link.addEventListener('click', () => {
-        navLinks.classList.remove('open');
-        toggle.classList.remove('open');
-      });
-    });
-    // Sticky nav shadow
-    window.addEventListener('scroll', () => {
-      document.querySelector('.nav').classList.toggle('scrolled', window.scrollY > 20);
-    });
-  </script>
+  <script src="assets/site.js" defer></script>
 
 </body>
 </html>

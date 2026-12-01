@@ -1,0 +1,44 @@
+const toggle = document.querySelector('.mobile-toggle');
+const navLinks = document.querySelector('.nav-links');
+
+function setMenuOpen(open) {
+  navLinks.classList.toggle('open', open);
+  toggle.classList.toggle('open', open);
+  toggle.setAttribute('aria-expanded', String(open));
+  toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+}
+
+toggle.addEventListener('click', () => {
+  setMenuOpen(toggle.getAttribute('aria-expanded') !== 'true');
+});
+navLinks.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click', () => setMenuOpen(false));
+});
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+    setMenuOpen(false);
+    toggle.focus();
+  }
+});
+window.addEventListener('scroll', () => {
+  document.querySelector('.nav').classList.toggle('scrolled', window.scrollY > 20);
+}, { passive: true });
+
+// Reveal older work before following a company logo or direct case-study link.
+function revealCase(hash) {
+  const target = document.getElementById(hash.slice(1));
+  if (!target) return null;
+  for (let parent = target.parentElement; parent; parent = parent.parentElement) {
+    if (parent.tagName === 'DETAILS') parent.open = true;
+  }
+  return target;
+}
+document.querySelectorAll('a[href^="#"]').forEach(link => {
+  link.addEventListener('click', () => revealCase(link.getAttribute('href')));
+});
+function revealLinkedCase() {
+  const target = revealCase(window.location.hash);
+  if (target && window.location.hash) target.scrollIntoView({ block: 'start' });
+}
+window.addEventListener('hashchange', revealLinkedCase);
+revealLinkedCase();
