@@ -223,6 +223,7 @@ h3 {
   margin-top: 14px;
   max-width: 470px;
 }
+.hero > .container { width: 100%; }
 .hero-simple .hero-content { max-width: 1000px; }
 .hero-simple h1 { font-size: clamp(2.2rem, 5.2vw, 3.8rem); line-height: 1.12; letter-spacing: -1px; }
 .hero-simple .hero-sub { max-width: 760px; margin-top: 18px; font-size: 1.125rem; line-height: 1.65; }
@@ -587,6 +588,29 @@ h3 {
 .booking-card .booking-alternative { font-size: 0.875rem; text-align: center; }
 .booking-rates { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--card-border); font-size: 0.875rem; color: var(--text-muted); }
 .booking-rates p { margin-bottom: 8px; }
+
+/* --- Contact options --- */
+.contact-main { padding: 108px 0 48px; }
+.contact-card { max-width: 760px; margin: 0 auto; padding: 32px; background: var(--card-bg); border: 1px solid var(--card-border); border-radius: var(--radius-lg); }
+.contact-card h1 { font-size: clamp(1.8rem, 4.5vw, 2.8rem); }
+.contact-intro { margin: 18px 0 28px; color: var(--text-muted); }
+.contact-label { display: block; font-weight: 600; margin-bottom: 8px; }
+.contact-address-row { display: flex; flex-wrap: wrap; gap: 12px; }
+.contact-address { width: 100%; min-width: 0; padding: 12px; border: 1px solid var(--card-border); border-radius: 6px; background: var(--bg); color: var(--primary); font: inherit; }
+.btn-secondary { background: transparent; color: var(--primary); border: 1px solid var(--primary); }
+.btn-secondary:hover { background: var(--bg-alt); }
+.contact-status { min-height: 3.2em; margin: 12px 0 20px; font-size: 0.875rem; color: var(--text-muted); }
+.contact-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.contact-note { margin-top: 14px; font-size: 0.875rem; color: var(--text-muted); }
+.contact-booking { margin-top: 28px; padding-top: 22px; border-top: 1px solid var(--card-border); }
+.contact-booking a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 480px) {
+  .contact-main { padding-top: 88px; }
+  .contact-card { padding: 20px; }
+  .contact-address { font-size: 0.875rem; }
+  .contact-actions { flex-direction: column; align-items: stretch; }
+  .contact-actions .btn { text-align: center; }
+}
 
 /* ============================
    FOOTER

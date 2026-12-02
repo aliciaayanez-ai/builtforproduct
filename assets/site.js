@@ -1,5 +1,6 @@
 const toggle = document.querySelector('.mobile-toggle');
 const navLinks = document.querySelector('.nav-links');
+const nav = document.querySelector('.nav');
 
 function setMenuOpen(open) {
   navLinks.classList.toggle('open', open);
@@ -11,9 +12,15 @@ function setMenuOpen(open) {
 toggle.addEventListener('click', () => {
   setMenuOpen(toggle.getAttribute('aria-expanded') !== 'true');
 });
-navLinks.querySelectorAll('a').forEach(link => {
+nav.querySelectorAll('a').forEach(link => {
   link.addEventListener('click', () => setMenuOpen(false));
 });
+// Reset mobile menu state when the desktop navigation becomes visible.
+const desktopNavigation = window.matchMedia('(min-width: 769px)');
+desktopNavigation.addEventListener('change', event => {
+  if (event.matches) setMenuOpen(false);
+});
+
 document.addEventListener('keydown', event => {
   if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
     setMenuOpen(false);
@@ -21,7 +28,7 @@ document.addEventListener('keydown', event => {
   }
 });
 window.addEventListener('scroll', () => {
-  document.querySelector('.nav').classList.toggle('scrolled', window.scrollY > 20);
+  nav.classList.toggle('scrolled', window.scrollY > 20);
 }, { passive: true });
 
 // Reveal older work before following a company logo or direct case-study link.
@@ -42,3 +49,21 @@ function revealLinkedCase() {
 }
 window.addEventListener('hashchange', revealLinkedCase);
 revealLinkedCase();
+
+// A visible address remains usable when clipboard access or a mail app is unavailable.
+const copyEmail = document.getElementById('copy-email');
+if (copyEmail) {
+  const emailAddress = document.getElementById('contact-email');
+  const copyStatus = document.getElementById('copy-email-status');
+  copyEmail.hidden = false;
+  copyEmail.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(emailAddress.value);
+      copyStatus.textContent = 'Email address copied.';
+    } catch {
+      emailAddress.focus();
+      emailAddress.select();
+      copyStatus.textContent = 'The address is selected. Copy it and paste it into your email.';
+    }
+  });
+}

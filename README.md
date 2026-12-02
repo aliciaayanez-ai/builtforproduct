@@ -36,10 +36,14 @@ Font: [Inter](https://fonts.google.com/specimen/Inter).
 
 ## Contact
 
-[Discuss your product](https://www.builtforproduct.com/schedule/) · [LinkedIn](https://linkedin.com/in/alicia-a-yanez) · [Email](mailto:alicia@builtforproduct.com)
+[Discuss your product](https://www.builtforproduct.com/schedule/) · [LinkedIn](https://linkedin.com/in/alicia-a-yanez) · [Email](https://www.builtforproduct.com/contact/)
 
-The local `schedule/` page explains the conversation, what to prepare (stage, problem, decision maker), and links to Alicia's existing Google appointment calendar. The booking button opens Alicia's current Google appointment link in a new tab, so it also works from the framed local preview. Booking happens in Google's calendar flow. No booking is submitted by the website itself, and availability and meeting details are supplied by Google. An email link remains available. The former email-draft form has been removed.
+The local `schedule/` page explains the conversation, what to prepare (stage, problem, decision maker), and links to Alicia's existing Google appointment calendar. The booking button opens Alicia's current Google appointment link in a new tab, so it also works from the framed local preview. Booking happens in Google's calendar flow. No booking is submitted by the website itself, and availability and meeting details are supplied by Google. Email CTAs lead to `contact/`, where visitors can copy the visible address, write in Gmail, or explicitly open their email app. Clipboard failures select the address for manual copying, and the address and compose links work without JavaScript. The former email-draft form has been removed.
 
 ## Local preview
 
 Run `python3 -m http.server 8765 --bind 127.0.0.1` from this directory, then visit `http://127.0.0.1:8765/`.
+
+## Regression checks
+
+Run `node --test tests/site.test.cjs` for navigation, deep-link, and contact-copy regressions.
