@@ -49,21 +49,3 @@ function revealLinkedCase() {
 }
 window.addEventListener('hashchange', revealLinkedCase);
 revealLinkedCase();
-
-// A visible address remains usable when clipboard access or a mail app is unavailable.
-const copyEmail = document.getElementById('copy-email');
-if (copyEmail) {
-  const emailAddress = document.getElementById('contact-email');
-  const copyStatus = document.getElementById('copy-email-status');
-  copyEmail.hidden = false;
-  copyEmail.addEventListener('click', async () => {
-    try {
-      await navigator.clipboard.writeText(emailAddress.value);
-      copyStatus.textContent = 'Email address copied.';
-    } catch {
-      emailAddress.focus();
-      emailAddress.select();
-      copyStatus.textContent = 'The address is selected. Copy it and paste it into your email.';
-    }
-  });
-}
